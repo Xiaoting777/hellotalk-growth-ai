@@ -34,3 +34,6 @@
 ## 复验
 
 网页本身无需 Node.js。若需检查回归，在本目录使用 Node.js 20 或以上运行 `node verify.mjs`，无需安装依赖。脚本从网页提取实际运行代码，检查静态入口、全部周总量、两种语言下 576 种视图渲染组合、阈值、未成熟数据、CSV 校验与数据源隔离。脚本不代替 GitHub Pages 发布状态检查。
+
+![Uploading mermaid-diagram.png…]()
+
